@@ -16,3 +16,7 @@ members = ["lxca-derive"]
 
 [features]
 test-files = []
+
+[[bin]]
+name = "test_debugs"
+required-features = ["test-files"]
